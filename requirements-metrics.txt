@@ -1,0 +1,7 @@
+# Install into the existing fusion environment with matching torch and torchvision.
+numpy
+Pillow
+scipy
+natsort
+tqdm
+openpyxl

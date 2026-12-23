@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "region-depth-fusion"
+version = "0.1.2"
+description = "Infrared–visible image fusion with SAM region and relative depth priors"
+requires-python = ">=3.9"
+dependencies = [
+    "torch>=2.6",
+    "numpy>=1.24,<2",
+    "Pillow>=9.4",
+]
+
+[project.optional-dependencies]
+priors = ["torchvision>=0.21", "opencv-python>=4.8,<4.12"]
+
+[project.scripts]
+region-depth-fusion = "region_depth_fusion.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["region_depth_fusion*"]
